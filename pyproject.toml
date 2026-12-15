@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "baran-last30"
+version = "1.0.0"
+description = "Last-N-days research digest from Hacker News + GitHub (CLI, offline-capable)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "Baran Avisat", email = "baranavisat@gmail.com" }]
+keywords = ["research", "hacker-news", "github", "digest", "agents", "ai", "offline"]
+dependencies = []
+
+[project.scripts]
+baran30 = "baran30:main"
+
+[project.urls]
+Homepage = "https://github.com/aoodiakdiro0001-ops/baran-last30"
+Repository = "https://github.com/aoodiakdiro0001-ops/baran-last30"
+
+[tool.setuptools]
+py-modules = ["baran30"]
